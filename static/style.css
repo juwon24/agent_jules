@@ -1,0 +1,47 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 20px;
+    background-color: #f4f4f9;
+    color: #333;
+}
+
+h1 {
+    color: #444;
+}
+
+.controls {
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#porosity-slider {
+    width: 250px;
+}
+
+#rock-canvas {
+    border: 2px solid #333;
+    background-color: #fff;
+}
+
+.results {
+    margin-top: 20px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #fff;
+    width: 400px;
+}
+
+.results h2 {
+    margin-top: 0;
+    color: #555;
+}
+
+p {
+    margin: 5px 0;
+}
